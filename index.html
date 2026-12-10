@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENTLEMAN | Premium Erkaklar Kiyimlari Do‘koni</title>
+    <!-- Google Fonts: Cinzel, Playfair Display & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <p><i class="fa-solid fa-crown"></i> O‘zbekiston bo‘ylab 1 500 000 so‘mdan yuqori xaridlar uchun BEPUL yetkazib berish!</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-gem"></i></span>
+                GENTLEMAN
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-cat="all">Bosh sahifa</a></li>
+                    <li><a href="#catalog" class="nav-link" data-cat="all">Kiyimlar</a></li>
+                    <li><a href="#catalog" class="nav-link" data-cat="Klassik kostyumlar">Kostyumlar</a></li>
+                    <li><a href="#catalog" class="nav-link" data-cat="Ko‘ylaklar">Ko‘ylaklar</a></li>
+                    <li><a href="#catalog" class="nav-link" data-cat="Shimlar">Shimlar</a></li>
+                    <li><a href="#catalog" class="nav-link" data-cat="Oyoq kiyimlar">Oyoq kiyimlar</a></li>
+                    <li><a href="#catalog" class="nav-link" data-cat="Soatlar va aksessuarlar">Aksessuarlar</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn" id="searchToggleBtn" title="Qidiruv">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="action-btn" id="wishlistOpenBtn" title="Sevimlilar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <button class="action-btn" id="cartOpenBtn" title="Savatcha">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Quick Search Bar Overlay -->
+        <div class="header-search-bar" id="headerSearchBar">
+            <div class="container search-bar-inner">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="quickSearchInput" placeholder="Mahsulot nomini kiriting (masalan: Kostyum, Soat, Tufli)...">
+                <button id="closeSearchBtn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg-zoom"></div>
+        <div class="hero-overlay"></div>
+        <div class="particles" id="particles"></div>
+        
+        <div class="container hero-content">
+            <span class="hero-subtitle fade-up">LUXURY MENSWEAR COLLECTION 2026</span>
+            <h1 class="hero-title fade-up delay-1">STYLE IS YOUR IDENTITY</h1>
+            <p class="hero-desc fade-up delay-2">O‘z uslubingni yarat! Italiya matolari va mukammal bichim asosida tikilgan premium erkaklar kolleksiyasi.</p>
+            <div class="hero-btns fade-up delay-3">
+                <a href="#catalog" class="btn btn-gold">
+                    <span>Xarid qilish</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#featured" class="btn btn-outline">Mashhur kolleksiya</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Pastga suring</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- KATEGORIYALAR SECTION -->
+    <section class="categories-section section-padding" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">KOLLEKSIYALAR</span>
+                <h2 class="section-title">Kategoriyalar bo‘yicha tanlang</h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Kategoriyalar JS orqali yoki statik tarzda chiziladi -->
+                <div class="category-card" data-category="Klassik kostyumlar">
+                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=600&q=80" alt="Klassik kostyumlar">
+                    <div class="category-overlay">
+                        <h3>Klassik kostyumlar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Kundalik kiyimlar">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=600&q=80" alt="Kundalik kiyimlar">
+                    <div class="category-overlay">
+                        <h3>Kundalik kiyimlar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Futbolkalar">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80" alt="Futbolkalar">
+                    <div class="category-overlay">
+                        <h3>Futbolkalar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Ko‘ylaklar">
+                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80" alt="Ko‘ylaklar">
+                    <div class="category-overlay">
+                        <h3>Ko‘ylaklar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Shimlar">
+                    <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=600&q=80" alt="Shimlar">
+                    <div class="category-overlay">
+                        <h3>Shimlar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Kurtkalar">
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80" alt="Kurtkalar">
+                    <div class="category-overlay">
+                        <h3>Kurtkalar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Oyoq kiyimlar">
+                    <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=600&q=80" alt="Oyoq kiyimlar">
+                    <div class="category-overlay">
+                        <h3>Oyoq kiyimlar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+
+                <div class="category-card" data-category="Soatlar va aksessuarlar">
+                    <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80" alt="Soatlar va aksessuarlar">
+                    <div class="category-overlay">
+                        <h3>Soatlar va aksessuarlar</h3>
+                        <span>Ko‘rish <i class="fa-solid fa-chevron-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAROUSEL SECTION (Eng mashhur mahsulotlar) -->
+    <section class="carousel-section section-padding" id="featured">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <span class="section-tag">EXCLUSIVE SELECTION</span>
+                    <h2 class="section-title">Eng mashhur premium mahsulotlar</h2>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prevSlide" aria-label="Oldingi">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <button class="carousel-btn" id="nextSlide" aria-label="Keyingi">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Premium mahsulotlar JS orqali yuklanadi -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILTER, QIDIRUV VA BARCHA MAHSULOTLAR (30 TA) -->
+    <section class="products-section section-padding" id="catalog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">KATALOG</span>
+                <h2 class="section-title">Barcha Premium Mahsulotlar</h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <!-- Filter & Search Controls -->
+            <div class="filter-toolbar">
+                <div class="filter-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="catalogSearchInput" placeholder="Mahsulot nomi bo‘yicha qidirish...">
+                </div>
+
+                <div class="filter-group">
+                    <select id="categoryFilter" class="custom-select">
+                        <option value="all">Barcha kategoriyalar</option>
+                        <option value="Klassik kostyumlar">Klassik kostyumlar</option>
+                        <option value="Kundalik kiyimlar">Kundalik kiyimlar</option>
+                        <option value="Futbolkalar">Futbolkalar</option>
+                        <option value="Ko‘ylaklar">Ko‘ylaklar</option>
+                        <option value="Shimlar">Shimlar</option>
+                        <option value="Kurtkalar">Kurtkalar</option>
+                        <option value="Oyoq kiyimlar">Oyoq kiyimlar</option>
+                        <option value="Soatlar va aksessuarlar">Soatlar va aksessuarlar</option>
+                    </select>
+
+                    <select id="sizeFilter" class="custom-select">
+                        <option value="all">Barcha o‘lchamlar</option>
+                        <option value="S">O‘lcham: S</option>
+                        <option value="M">O‘lcham: M</option>
+                        <option value="L">O‘lcham: L</option>
+                        <option value="XL">O‘lcham: XL</option>
+                        <option value="XXL">O‘lcham: XXL</option>
+                    </select>
+
+                    <select id="priceSort" class="custom-select">
+                        <option value="default">Saralash: Standart</option>
+                        <option value="asc">Eng arzon mahsulotlar</option>
+                        <option value="desc">Eng qimmat mahsulotlar</option>
+                        <option value="discount">Eng katta chegirmalar</option>
+                    </select>
+
+                    <button class="btn-reset" id="resetFiltersBtn" title="Filtrlarni tozalash">
+                        <i class="fa-solid fa-rotate-right"></i> Tozalash
+                    </button>
+                </div>
+            </div>
+
+            <div class="results-info">
+                <p id="resultsCountText">Jami 30 ta mahsulot ko‘rsatilmoqda</p>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- 30 ta mahsulot JS orqali generatsiya qilinadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BRAND FEATURES BANNER -->
+    <section class="features-banner">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-award"></i>
+                <h4>100% Original Sifat</h4>
+                <p>Italiya va Turkiyaning eng sara matolari</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h4>Tezkor Yetkazib Berish</h4>
+                <p>Toshkent bo‘ylab 2 soatda, viloyatlarga 24 soatda</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-ruler-combined"></i>
+                <h4>Individual Moslashuv</h4>
+                <p>Har bir mijoz qomatiga ideal o‘tiruvchi bichim</p>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h4>Xavfsiz To‘lov</h4>
+                <p>Click, Payme, Uzcard, Humo va naqd pul orqali</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-gem"></i></span>
+                    GENTLEMAN
+                </a>
+                <p class="footer-about">
+                    GENTLEMAN — zamonaviy va muvaffaqiyatli erkaklar uchun yaratilgan hashamatli kiyimlar brendi. Bizning maqsadimiz — har bir detalda mukammallik va o‘ziga bo‘lgan ishonchni taqdim etish.
+                </p>
+                <div class="social-links">
+                    <a href="https://t.me" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Kategoriyalar</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalog" onclick="filterByCategory('Klassik kostyumlar')">Klassik kostyumlar</a></li>
+                    <li><a href="#catalog" onclick="filterByCategory('Ko‘ylaklar')">Ko‘ylaklar</a></li>
+                    <li><a href="#catalog" onclick="filterByCategory('Shimlar')">Shimlar</a></li>
+                    <li><a href="#catalog" onclick="filterByCategory('Oyoq kiyimlar')">Oyoq kiyimlar</a></li>
+                    <li><a href="#catalog" onclick="filterByCategory('Soatlar va aksessuarlar')">Soatlar va aksessuarlar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Yetkazib berish va To‘lov</h4>
+                <p class="footer-text">
+                    <strong>Yetkazib berish:</strong> Toshkent shahri ichida kuryer orqali bepul (1.5 mln so‘mdan yuqori xaridlarga). O‘zbekistonning barcha viloyatlariga BTS / Fargo pochta xizmati orqali yetkaziladi.
+                </p>
+                <div class="payment-methods">
+                    <span class="pay-badge">PAYME</span>
+                    <span class="pay-badge">CLICK</span>
+                    <span class="pay-badge">UZCARD</span>
+                    <span class="pay-badge">HUMO</span>
+                    <span class="pay-badge">VISA / MC</span>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Aloqa ma'lumotlari</h4>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy (Luxury Mall)</li>
+                    <li><i class="fa-solid fa-phone"></i> +998 (90) 777-00-77</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@gentleman-uz.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Har kuni: 10:00 – 22:00</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 GENTLEMAN Luxury Menswear. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SAVATCHA SIDEBAR (CART DRAWER) -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Savatcha (<span id="drawerCartCount">0</span>)</h3>
+            <button class="close-drawer" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="drawer-body" id="cartItemsContainer">
+            <!-- Savatcha mahsulotlari JS orqali qo'shiladi -->
+        </div>
+
+        <div class="drawer-footer" id="cartFooter">
+            <div class="cart-total-row">
+                <span>Jami summa:</span>
+                <strong id="cartTotalPrice">0 so‘m</strong>
+            </div>
+            <button class="btn btn-gold btn-full" id="openCheckoutBtn">
+                Buyurtma berish <i class="fa-solid fa-check"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- SEVIMLILAR SIDEBAR (WISHLIST DRAWER) -->
+    <div class="drawer-overlay" id="wishlistOverlay"></div>
+    <aside class="drawer" id="wishlistDrawer">
+        <div class="drawer-header">
+            <h3><i class="fa-solid fa-heart"></i> Sevimlilar (<span id="drawerWishlistCount">0</span>)</h3>
+            <button class="close-drawer" id="closeWishlistBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="drawer-body" id="wishlistItemsContainer">
+            <!-- Sevimli mahsulotlar JS orqali qo'shiladi -->
+        </div>
+    </aside>
+
+    <!-- BUYURTMA BERISH MODAL (CHECKOUT MODAL) -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Buyurtmani rasmiylashtirish</h3>
+                <button class="close-modal" id="closeCheckoutModal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <form id="checkoutForm" class="checkout-form">
+                <div class="order-summary-box" id="orderSummaryBox">
+                    <!-- Tanlangan mahsulotlar va o'lchamlari ro'yxati -->
+                </div>
+
+                <div class="form-group">
+                    <label for="customerName">Ism va familiya *</label>
+                    <input type="text" id="customerName" required placeholder="Masalan: Sardor Karimov">
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">Telefon raqam *</label>
+                    <input type="tel" id="customerPhone" required placeholder="+998 90 123 45 67">
+                </div>
+
+                <div class="form-group">
+                    <label for="customerSizeNote">Asosiy o‘lchamni tasdiqlang *</label>
+                    <select id="customerSizeNote" required>
+                        <option value="Savatchada tanlangan o‘lchamlar">Savatchada tanlangan o‘lchamlar bo‘yicha</option>
+                        <option value="S">S (46)</option>
+                        <option value="M">M (48)</option>
+                        <option value="L">L (50)</option>
+                        <option value="XL">XL (52)</option>
+                        <option value="XXL">XXL (54)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerAddress">Yetkazib berish manzili *</label>
+                    <textarea id="customerAddress" rows="3" required placeholder="Shahar, tuman, ko‘cha, uy va xonadon raqami..."></textarea>
+                </div>
+
+                <div class="checkout-total">
+                    <span>To‘lov summasi:</span>
+                    <strong id="checkoutTotalAmount">0 so‘m</strong>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-full">
+                    Buyurtmani tasdiqlash <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- SUCCESS MESSAGE MODAL -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-box success-box">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3>Buyurtmangiz qabul qilindi!</h3>
+            <p id="successMessageText">Hurmatli mijoz, buyurtmangiz muvaffaqiyatli rasmiylashtirildi. Operatorimiz tez orada siz bilan bog‘lanadi.</p>
+            <button class="btn btn-gold" id="closeSuccessModal">Ajoyib!</button>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
